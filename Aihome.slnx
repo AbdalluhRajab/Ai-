@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Aihome/Aihome.vcxproj" Id="4bb9336a-3c0e-4317-9f1b-1a0ddcdcd10c" />
+</Solution>

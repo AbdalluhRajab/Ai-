@@ -1,0 +1,25 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*/x64/
+*/Debug/
+*/Release/
+
+# Build artifacts
+*.obj
+*.ilk
+*.pdb
+*.idb
+*.exe
+*.log
+*.recipe
+*.tlog
+*.ipch
+*.vsidx
+*.suo
+*.user
+*.db
+*.db-shm
+*.db-wal
